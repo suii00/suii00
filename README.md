@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+![Spotify recently played](https://spotify-recently-played-readme.vercel.app/api?user=31xt5apzfxv6uzpcgyyvu77buo2q&count=5&width=400)
 <!--
 **suii00/suii00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
